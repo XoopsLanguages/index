@@ -1,0 +1,695 @@
+{
+  "updated": "2026-05-04",
+  "version": "1.0",
+  "source": "https://github.com/XoopsLanguages/index",
+  "languages": [
+    {
+      "language": "arabic",
+      "code": "ar",
+      "name": "Arabic",
+      "nativeName": "العربية",
+      "rtl": true,
+      "repo": "XoopsLanguages/arabic",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/arabic/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 0.0,
+          "download": "https://github.com/XoopsLanguages/arabic/releases/download/latest/arabic-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "aussie",
+      "code": "en-AU",
+      "name": "English (Australian)",
+      "nativeName": "English (Australian)",
+      "rtl": false,
+      "repo": "XoopsLanguages/aussie",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/aussie/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 0.0,
+          "download": "https://github.com/XoopsLanguages/aussie/releases/download/latest/aussie-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "bosnian",
+      "code": "bs",
+      "name": "Bosnian",
+      "nativeName": "Bosanski",
+      "rtl": false,
+      "repo": "XoopsLanguages/bosnian",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/bosnian/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 0.0,
+          "download": "https://github.com/XoopsLanguages/bosnian/releases/download/latest/bosnian-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "brazilian",
+      "code": "pt-BR",
+      "name": "Portuguese (Brazil)",
+      "nativeName": "Português (Brasil)",
+      "rtl": false,
+      "repo": "XoopsLanguages/brazilian",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/brazilian/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 0.0,
+          "download": "https://github.com/XoopsLanguages/brazilian/releases/download/latest/brazilian-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "bulgarian",
+      "code": "bg",
+      "name": "Bulgarian",
+      "nativeName": "Български",
+      "rtl": false,
+      "repo": "XoopsLanguages/bulgarian",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/bulgarian/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 0.0,
+          "download": "https://github.com/XoopsLanguages/bulgarian/releases/download/latest/bulgarian-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "catalan",
+      "code": "ca",
+      "name": "Catalan",
+      "nativeName": "Català",
+      "rtl": false,
+      "repo": "XoopsLanguages/catalan",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/catalan/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 0.0,
+          "download": "https://github.com/XoopsLanguages/catalan/releases/download/latest/catalan-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "chinese",
+      "code": "zh",
+      "name": "Chinese",
+      "nativeName": "中文",
+      "rtl": false,
+      "repo": "XoopsLanguages/chinese",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/chinese/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 0.0,
+          "download": "https://github.com/XoopsLanguages/chinese/releases/download/latest/chinese-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "croatian",
+      "code": "hr",
+      "name": "Croatian",
+      "nativeName": "Hrvatski",
+      "rtl": false,
+      "repo": "XoopsLanguages/croatian",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/croatian/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 0.0,
+          "download": "https://github.com/XoopsLanguages/croatian/releases/download/latest/croatian-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "czech",
+      "code": "cs",
+      "name": "Czech",
+      "nativeName": "Čeština",
+      "rtl": false,
+      "repo": "XoopsLanguages/czech",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/czech/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/czech/releases/download/latest/czech-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "danish",
+      "code": "da",
+      "name": "Danish",
+      "nativeName": "Dansk",
+      "rtl": false,
+      "repo": "XoopsLanguages/danish",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/danish/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.1,
+          "download": "https://github.com/XoopsLanguages/danish/releases/download/latest/danish-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "dutch",
+      "code": "nl",
+      "name": "Dutch",
+      "nativeName": "Nederlands",
+      "rtl": false,
+      "repo": "XoopsLanguages/dutch",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/dutch/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/dutch/releases/download/latest/dutch-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "elven",
+      "code": "el",
+      "name": "Elven",
+      "nativeName": "Elven",
+      "rtl": false,
+      "repo": "XoopsLanguages/elven",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/elven/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 0.0,
+          "download": "https://github.com/XoopsLanguages/elven/releases/download/latest/elven-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "english-Reference",
+      "code": "en",
+      "name": "English (Reference)",
+      "nativeName": "English",
+      "rtl": false,
+      "repo": "XoopsLanguages/english-Reference",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/english-Reference/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 100.0,
+          "download": "https://github.com/XoopsLanguages/english-Reference/releases/download/latest/english-Reference-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "finnish",
+      "code": "fi",
+      "name": "Finnish",
+      "nativeName": "Suomi",
+      "rtl": false,
+      "repo": "XoopsLanguages/finnish",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/finnish/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/finnish/releases/download/latest/finnish-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "french",
+      "code": "fr",
+      "name": "French",
+      "nativeName": "Français",
+      "rtl": false,
+      "repo": "XoopsLanguages/french",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/french/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/french/releases/download/latest/french-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "galician",
+      "code": "gl",
+      "name": "Galician",
+      "nativeName": "Galego",
+      "rtl": false,
+      "repo": "XoopsLanguages/galician",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/galician/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/galician/releases/download/latest/galician-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "german",
+      "code": "de",
+      "name": "German",
+      "nativeName": "Deutsch",
+      "rtl": false,
+      "repo": "XoopsLanguages/german",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/german/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 99.8,
+          "download": "https://github.com/XoopsLanguages/german/releases/download/latest/german-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "greek",
+      "code": "el",
+      "name": "Greek",
+      "nativeName": "Ελληνικά",
+      "rtl": false,
+      "repo": "XoopsLanguages/greek",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/greek/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 99.9,
+          "download": "https://github.com/XoopsLanguages/greek/releases/download/latest/greek-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "gujarati",
+      "code": "gu",
+      "name": "Gujarati",
+      "nativeName": "ગુજરાતી",
+      "rtl": false,
+      "repo": "XoopsLanguages/gujarati",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/gujarati/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 0.2,
+          "download": "https://github.com/XoopsLanguages/gujarati/releases/download/latest/gujarati-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "hebrew",
+      "code": "he",
+      "name": "Hebrew",
+      "nativeName": "עברית",
+      "rtl": true,
+      "repo": "XoopsLanguages/hebrew",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/hebrew/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/hebrew/releases/download/latest/hebrew-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "hungarian",
+      "code": "hu",
+      "name": "Hungarian",
+      "nativeName": "Magyar",
+      "rtl": false,
+      "repo": "XoopsLanguages/hungarian",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/hungarian/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.1,
+          "download": "https://github.com/XoopsLanguages/hungarian/releases/download/latest/hungarian-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "italian",
+      "code": "it",
+      "name": "Italian",
+      "nativeName": "Italiano",
+      "rtl": false,
+      "repo": "XoopsLanguages/italian",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/italian/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 99.7,
+          "download": "https://github.com/XoopsLanguages/italian/releases/download/latest/italian-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "japanese",
+      "code": "ja",
+      "name": "Japanese",
+      "nativeName": "日本語",
+      "rtl": false,
+      "repo": "XoopsLanguages/japanese",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/japanese/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 100.0,
+          "download": "https://github.com/XoopsLanguages/japanese/releases/download/latest/japanese-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "korean",
+      "code": "ko",
+      "name": "Korean",
+      "nativeName": "한국어",
+      "rtl": false,
+      "repo": "XoopsLanguages/korean",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/korean/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.3,
+          "download": "https://github.com/XoopsLanguages/korean/releases/download/latest/korean-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "malaysian",
+      "code": "ms",
+      "name": "Malaysian",
+      "nativeName": "Bahasa Melayu",
+      "rtl": false,
+      "repo": "XoopsLanguages/malaysian",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/malaysian/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/malaysian/releases/download/latest/malaysian-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "nederlands",
+      "code": "nl",
+      "name": "Dutch (Netherlands)",
+      "nativeName": "Nederlands",
+      "rtl": false,
+      "repo": "XoopsLanguages/nederlands",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/nederlands/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 0.0,
+          "download": "https://github.com/XoopsLanguages/nederlands/releases/download/latest/nederlands-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "norwegian",
+      "code": "nb",
+      "name": "Norwegian",
+      "nativeName": "Norsk",
+      "rtl": false,
+      "repo": "XoopsLanguages/norwegian",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/norwegian/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/norwegian/releases/download/latest/norwegian-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "persian",
+      "code": "fa",
+      "name": "Persian",
+      "nativeName": "فارسی",
+      "rtl": true,
+      "repo": "XoopsLanguages/persian",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/persian/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 99.7,
+          "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "polish",
+      "code": "pl",
+      "name": "Polish",
+      "nativeName": "Polski",
+      "rtl": false,
+      "repo": "XoopsLanguages/polish",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/polish/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 99.9,
+          "download": "https://github.com/XoopsLanguages/polish/releases/download/latest/polish-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "portuguese",
+      "code": "pt",
+      "name": "Portuguese",
+      "nativeName": "Português",
+      "rtl": false,
+      "repo": "XoopsLanguages/portuguese",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/portuguese/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/portuguese/releases/download/latest/portuguese-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "portuguesebr",
+      "code": "pt-BR",
+      "name": "Portuguese (Brazil)",
+      "nativeName": "Português (Brasil)",
+      "rtl": false,
+      "repo": "XoopsLanguages/portuguesebr",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/portuguesebr/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 0.0,
+          "download": "https://github.com/XoopsLanguages/portuguesebr/releases/download/latest/portuguesebr-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "romanian",
+      "code": "ro",
+      "name": "Romanian",
+      "nativeName": "Română",
+      "rtl": false,
+      "repo": "XoopsLanguages/romanian",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/romanian/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/romanian/releases/download/latest/romanian-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "russian",
+      "code": "ru",
+      "name": "Russian",
+      "nativeName": "Русский",
+      "rtl": false,
+      "repo": "XoopsLanguages/russian",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/russian/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 99.8,
+          "download": "https://github.com/XoopsLanguages/russian/releases/download/latest/russian-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "schinese",
+      "code": "zh-CN",
+      "name": "Chinese (Simplified)",
+      "nativeName": "简体中文",
+      "rtl": false,
+      "repo": "XoopsLanguages/schinese",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/schinese/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/schinese/releases/download/latest/schinese-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "slovenian",
+      "code": "sl",
+      "name": "Slovenian",
+      "nativeName": "Slovenščina",
+      "rtl": false,
+      "repo": "XoopsLanguages/slovenian",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/slovenian/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/slovenian/releases/download/latest/slovenian-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "spanish",
+      "code": "es",
+      "name": "Spanish",
+      "nativeName": "Español",
+      "rtl": false,
+      "repo": "XoopsLanguages/spanish",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/spanish/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 100.0,
+          "download": "https://github.com/XoopsLanguages/spanish/releases/download/latest/spanish-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "swedish",
+      "code": "sv",
+      "name": "Swedish",
+      "nativeName": "Svenska",
+      "rtl": false,
+      "repo": "XoopsLanguages/swedish",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/swedish/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.1,
+          "download": "https://github.com/XoopsLanguages/swedish/releases/download/latest/swedish-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "tchinese",
+      "code": "zh-TW",
+      "name": "Chinese (Traditional)",
+      "nativeName": "繁體中文",
+      "rtl": false,
+      "repo": "XoopsLanguages/tchinese",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/tchinese/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 99.9,
+          "download": "https://github.com/XoopsLanguages/tchinese/releases/download/latest/tchinese-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "thai",
+      "code": "th",
+      "name": "Thai",
+      "nativeName": "ภาษาไทย",
+      "rtl": false,
+      "repo": "XoopsLanguages/thai",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/thai/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/thai/releases/download/latest/thai-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "turkish",
+      "code": "tr",
+      "name": "Turkish",
+      "nativeName": "Türkçe",
+      "rtl": false,
+      "repo": "XoopsLanguages/turkish",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/turkish/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/turkish/releases/download/latest/turkish-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "ukrainian",
+      "code": "uk",
+      "name": "Ukrainian",
+      "nativeName": "Українська",
+      "rtl": false,
+      "repo": "XoopsLanguages/ukrainian",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/ukrainian/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.1,
+          "download": "https://github.com/XoopsLanguages/ukrainian/releases/download/latest/ukrainian-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "urdu",
+      "code": "ur",
+      "name": "Urdu",
+      "nativeName": "اردو",
+      "rtl": true,
+      "repo": "XoopsLanguages/urdu",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/urdu/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.2,
+          "download": "https://github.com/XoopsLanguages/urdu/releases/download/latest/urdu-core-2.7.0.zip"
+        }
+      }
+    },
+    {
+      "language": "vietnamese",
+      "code": "vi",
+      "name": "Vietnamese",
+      "nativeName": "Tiếng Việt",
+      "rtl": false,
+      "repo": "XoopsLanguages/vietnamese",
+      "manifest": "https://raw.githubusercontent.com/XoopsLanguages/vietnamese/master/manifest.json",
+      "core": {
+        "2.7.0": {
+          "lifecycle": "active",
+          "coverage": 98.1,
+          "download": "https://github.com/XoopsLanguages/vietnamese/releases/download/latest/vietnamese-core-2.7.0.zip"
+        }
+      }
+    }
+  ]
+}
